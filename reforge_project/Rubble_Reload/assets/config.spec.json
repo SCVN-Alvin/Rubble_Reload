@@ -1,20 +1,350 @@
 {
- "moveSpeed": {
-  "label": "Move speed",
-  "hint": "how fast the mannequin runs",
-  "group": "Gameplay",
-  "min": 1,
-  "max": 20,
+ "gravity": {
+  "label": "Gravity",
+  "hint": "downward pull on every body (v0.6: 12)",
+  "group": "Physics",
+  "min": 4,
+  "max": 30,
   "step": 0.5,
-  "unit": "m/s",
-  "low": "slow",
-  "high": "fast",
-  "ref": "_Player_MoveSpeed",
-  "factor": 1
+  "unit": "m/s²"
+ },
+ "solverIterations": {
+  "label": "Solver iterations",
+  "hint": "contact solver passes per step (v0.6: 12)",
+  "group": "Physics",
+  "min": 4,
+  "max": 30,
+  "step": 1,
+  "unit": "",
+  "restart": true
+ },
+ "friction": {
+  "label": "Friction",
+  "hint": "contact friction of every pair (v0.6: 0.45)",
+  "group": "Physics",
+  "min": 0,
+  "max": 1,
+  "step": 0.01,
+  "unit": ""
+ },
+ "restitution": {
+  "label": "Bounce",
+  "hint": "contact restitution of every pair (v0.6: 0.08)",
+  "group": "Physics",
+  "min": 0,
+  "max": 1,
+  "step": 0.01,
+  "unit": ""
+ },
+ "blockMass": {
+  "label": "Wood block mass",
+  "hint": "mass of a wood block (v0.6: 1)",
+  "group": "Physics",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.1,
+  "unit": "kg"
+ },
+ "stoneMass": {
+  "label": "Stone block mass",
+  "hint": "mass of a stone block (v0.6: 1.4)",
+  "group": "Physics",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.1,
+  "unit": "kg"
+ },
+ "goldMass": {
+  "label": "Gold crate mass",
+  "hint": "mass of a gold crate (v0.6: 1)",
+  "group": "Physics",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.1,
+  "unit": "kg"
+ },
+ "kegMass": {
+  "label": "Keg mass",
+  "hint": "mass of a powder keg (v0.6: 0.8)",
+  "group": "Physics",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.1,
+  "unit": "kg"
+ },
+ "goblinMass": {
+  "label": "Goblin mass",
+  "hint": "mass of a plain goblin (v0.6: 0.6)",
+  "group": "Physics",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.1,
+  "unit": "kg"
+ },
+ "fuseCap": {
+  "label": "Fuse cap",
+  "hint": "the most Fuse the meter holds (v0.6: 10)",
+  "group": "Fuse",
+  "min": 3,
+  "max": 20,
+  "step": 1,
+  "unit": ""
+ },
+ "goldValue": {
+  "label": "Gold crate Fuse",
+  "hint": "Fuse for a gold crate off the cliff (v0.6: 3)",
+  "group": "Fuse",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "blockValue": {
+  "label": "Block Fuse",
+  "hint": "Fuse for a wood or stone block off the cliff (v0.6: 1)",
+  "group": "Fuse",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "chainWindow": {
+  "label": "Chain window",
+  "hint": "seconds between falls that keep a chain alive (v0.6: 1.0)",
+  "group": "Fuse",
+  "min": 0.1,
+  "max": 3,
+  "step": 0.05,
+  "unit": "s"
+ },
+ "chainX2At": {
+  "label": "Chain ×2 at",
+  "hint": "falls in a chain for ×2 (v0.6: 3)",
+  "group": "Fuse",
+  "min": 2,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "chainX3At": {
+  "label": "Chain ×3 at",
+  "hint": "falls in a chain for ×3 (v0.6: 6)",
+  "group": "Fuse",
+  "min": 3,
+  "max": 15,
+  "step": 1,
+  "unit": ""
+ },
+ "stars3At": {
+  "label": "3 stars at",
+  "hint": "Fuse left for 3 stars (v0.6: 4)",
+  "group": "Fuse",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "stars2At": {
+  "label": "2 stars at",
+  "hint": "Fuse left for 2 stars (v0.6: 2)",
+  "group": "Fuse",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "costCannonball": {
+  "label": "Cannonball cost",
+  "hint": "Fuse per Cannonball (v0.6: 1)",
+  "group": "Shots",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "costSplit": {
+  "label": "Split cost",
+  "hint": "Fuse per Split ×3 (v0.6: 2)",
+  "group": "Shots",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "costHeavy": {
+  "label": "Heavy cost",
+  "hint": "Fuse per Heavy (v0.6: 3)",
+  "group": "Shots",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "costBomb": {
+  "label": "Bomb cost",
+  "hint": "Fuse per Bomb (v0.6: 5)",
+  "group": "Shots",
+  "min": 0,
+  "max": 10,
+  "step": 1,
+  "unit": ""
+ },
+ "pitchDeg": {
+  "label": "Cannon pitch",
+  "hint": "fixed launch angle (v0.6: 25)",
+  "group": "Shots",
+  "min": 5,
+  "max": 60,
+  "step": 1,
+  "unit": "°"
+ },
+ "splitYaw": {
+  "label": "Split spread",
+  "hint": "yaw between the three Split balls (v0.6: 0.1)",
+  "group": "Shots",
+  "min": 0,
+  "max": 0.5,
+  "step": 0.01,
+  "unit": "rad"
+ },
+ "ballMass": {
+  "label": "Ball mass",
+  "hint": "mass of a Cannonball, Split or Bomb ball (v0.6: 3)",
+  "group": "Shots",
+  "min": 0.5,
+  "max": 30,
+  "step": 0.5,
+  "unit": "kg"
+ },
+ "ballRadius": {
+  "label": "Ball radius",
+  "hint": "radius of a Cannonball, Split or Bomb ball (v0.6: 0.38)",
+  "group": "Shots",
+  "min": 0.1,
+  "max": 1,
+  "step": 0.01,
+  "unit": "m"
+ },
+ "heavyMass": {
+  "label": "Heavy mass",
+  "hint": "mass of a Heavy ball (v0.6: 14)",
+  "group": "Shots",
+  "min": 1,
+  "max": 50,
+  "step": 0.5,
+  "unit": "kg"
+ },
+ "heavyRadius": {
+  "label": "Heavy radius",
+  "hint": "radius of a Heavy ball (v0.6: 0.55)",
+  "group": "Shots",
+  "min": 0.1,
+  "max": 1.5,
+  "step": 0.01,
+  "unit": "m"
+ },
+ "speedMin": {
+  "label": "Shot speed min",
+  "hint": "slowest shot a drag gives (v0.6: 12)",
+  "group": "Shots",
+  "min": 5,
+  "max": 40,
+  "step": 0.5,
+  "unit": "m/s"
+ },
+ "speedMax": {
+  "label": "Shot speed max",
+  "hint": "fastest shot a drag gives (v0.6: 32)",
+  "group": "Shots",
+  "min": 5,
+  "max": 60,
+  "step": 0.5,
+  "unit": "m/s"
+ },
+ "speedStart": {
+  "label": "Shot speed start",
+  "hint": "shot speed when the drag starts (v0.6: 14)",
+  "group": "Shots",
+  "min": 5,
+  "max": 40,
+  "step": 0.5,
+  "unit": "m/s"
+ },
+ "yawMax": {
+  "label": "Aim yaw max",
+  "hint": "widest left or right aim (v0.6: 0.45)",
+  "group": "Shots",
+  "min": 0.1,
+  "max": 1,
+  "step": 0.01,
+  "unit": "rad"
+ },
+ "koDrop": {
+  "label": "Knock-out drop",
+  "hint": "drop in metres that knocks out a resting goblin (v0.6: 2.0)",
+  "group": "Gameplay",
+  "min": 0.5,
+  "max": 6,
+  "step": 0.1,
+  "unit": "m"
+ },
+ "bombRadius": {
+  "label": "Bomb radius",
+  "hint": "reach of a Bomb blast (v0.6: 3.4)",
+  "group": "Blasts",
+  "min": 1,
+  "max": 8,
+  "step": 0.1,
+  "unit": "m"
+ },
+ "bombForce": {
+  "label": "Bomb force",
+  "hint": "push of a Bomb blast (v0.6: 30)",
+  "group": "Blasts",
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "unit": ""
+ },
+ "armorBreakRadius": {
+  "label": "Armor crack radius",
+  "hint": "a Bomb cracks bunkers and vaults inside this distance (v0.6: 2.6)",
+  "group": "Blasts",
+  "min": 0.5,
+  "max": 6,
+  "step": 0.1,
+  "unit": "m"
+ },
+ "kegRadius": {
+  "label": "Keg radius",
+  "hint": "reach of a keg blast (v0.6: 3.2)",
+  "group": "Blasts",
+  "min": 1,
+  "max": 8,
+  "step": 0.1,
+  "unit": "m"
+ },
+ "kegForce": {
+  "label": "Keg force",
+  "hint": "push of a keg blast (v0.6: 26)",
+  "group": "Blasts",
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "unit": ""
+ },
+ "kegDelay": {
+  "label": "Keg chain delay",
+  "hint": "delay before a keg lit by another blast explodes (v0.6: 0.18)",
+  "group": "Blasts",
+  "min": 0,
+  "max": 1,
+  "step": 0.01,
+  "unit": "s"
  },
  "timeScale": {
   "label": "Game speed",
-  "hint": "the whole game slower or faster (1 = normal)",
+  "hint": "the whole game slower or faster (v0.6 default: 0.7)",
   "group": "Gameplay",
   "min": 0.25,
   "max": 2,
@@ -24,41 +354,32 @@
   "high": "fast forward"
  },
  "portraitDistance": {
-  "label": "Camera size · portrait",
-  "hint": "how much of the map the phone shows upright (half the view's height)",
+  "label": "Camera size",
+  "hint": "half the view height at the look point; 11.287 puts the camera at v0.6's (0, 9, 15.5)",
   "group": "Camera",
   "min": 4,
   "max": 30,
-  "step": 0.5,
-  "unit": "m",
-  "low": "close",
-  "high": "wide",
-  "ref": "_Camera_PortraitDistance",
-  "factor": 1
+  "step": 0.01,
+  "unit": "m"
  },
  "landscapeDistance": {
   "label": "Camera size · landscape",
-  "hint": "how much of the map the phone shows sideways (half the view's height)",
+  "hint": "the same in landscape (the game shows a 9:16 box)",
   "group": "Camera",
   "min": 4,
   "max": 30,
-  "step": 0.5,
-  "unit": "m",
-  "low": "close",
-  "high": "wide",
-  "ref": "_Camera_LandscapeDistance",
-  "factor": 1
+  "step": 0.01,
+  "unit": "m"
  },
  "cameraDistance": {
   "label": "Follow distance",
-  "hint": "how far back the camera sits behind the player (the top-down view looks the same; tall scenery close to the camera may be cut)",
+  "hint": "not used by the perspective camera",
   "group": "Camera",
   "min": 5,
   "max": 50,
   "step": 1,
   "unit": "m",
-  "low": "near",
-  "high": "far"
+  "tune": false
  },
  "maxFps": {
   "label": "Max FPS",

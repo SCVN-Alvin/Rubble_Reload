@@ -1,187 +1,35 @@
 {
- "M_Floor": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
+ "M_Ground": {
+  "shader": "Standard",
+  "kind": "standard",
   "color": [
-   0.56,
-   0.56,
-   0.57
+   0.4235,
+   0.6078,
+   0.3059
   ],
-  "shadowColor": [
-   0.6,
-   0.6,
-   0.62
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000,
-  "grid": {
-   "size": 1,
-   "width": 0.025,
-   "shade": 0.86,
-   "major": 5
-  }
+  "glossiness": 0.1,
+  "metallic": 0
  },
- "M_Wall": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
+ "M_Cliff": {
+  "shader": "Standard",
+  "kind": "standard",
   "color": [
-   0.34,
-   0.345,
-   0.36
+   0.8275,
+   0.6039,
+   0.3843
   ],
-  "shadowColor": [
-   0.6,
-   0.6,
-   0.62
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000
+  "glossiness": 0.1,
+  "metallic": 0
  },
- "M_Block": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
+ "M_CliffTop": {
+  "shader": "Standard",
+  "kind": "standard",
   "color": [
-   0.62,
-   0.62,
-   0.63
+   0.9529,
+   0.7804,
+   0.4784
   ],
-  "shadowColor": [
-   0.62,
-   0.62,
-   0.64
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000
- },
- "M_Pad": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
-  "color": [
-   0.6,
-   0.2,
-   0.18
-  ],
-  "shadowColor": [
-   0.62,
-   0.6,
-   0.6
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000
- },
- "M_Ball": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
-  "color": [
-   0.93,
-   0.5,
-   0.18
-  ],
-  "shadowColor": [
-   0.6,
-   0.5,
-   0.48
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000
- },
- "M_Ball_Band": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
-  "color": [
-   0.96,
-   0.95,
-   0.92
-  ],
-  "shadowColor": [
-   0.6,
-   0.6,
-   0.62
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000
- },
- "M_Mannequin": {
-  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
-  "kind": "toon",
-  "color": [
-   0.66,
-   0.66,
-   0.67
-  ],
-  "shadowColor": [
-   0.42,
-   0.42,
-   0.45
-  ],
-  "highlightColor": [
-   1,
-   1,
-   1
-  ],
-  "ramp": {
-   "threshold": 0.6,
-   "smoothing": 0.35
-  },
-  "queue": 2000,
-  "specular": {
-   "color": [
-    0.6,
-    0.6,
-    0.6
-   ],
-   "size": 0.2,
-   "smoothness": 0.3,
-   "roughness": 0.5,
-   "stylized": false
-  }
+  "glossiness": 0.2,
+  "metallic": 0
  }
 }

@@ -49,3 +49,8 @@ venv/
 !.vscode/settings.json
 !.vscode/extensions.json
 *.swp
+
+# Local only: AI workflow files and build references
+/AI_Workflow/
+/CLAUDE.md
+/reforge_project/Rubble_Reload/references/

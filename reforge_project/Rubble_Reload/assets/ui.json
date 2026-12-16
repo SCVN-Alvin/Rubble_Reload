@@ -1,0 +1,534 @@
+{
+ "scaler": {
+  "ref": [
+   720,
+   1280
+  ],
+  "mode": "expand"
+ },
+ "elements": {
+  "Goblins Pill": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     227.6,
+     71.1
+    ],
+    "radius": 35.6,
+    "fill": "rgba(70,84,108,.62)"
+   },
+   "place": {
+    "ax": 0.1877,
+    "ay": 0.0444
+   },
+   "safe": false
+  },
+  "Goblins Text": {
+   "make": {
+    "kind": "text",
+    "text": "Goblins 1",
+    "size": 33.8,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#e8ecf2",
+   "parent": "Goblins Pill",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Level Pill": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     142.2,
+     71.1
+    ],
+    "radius": 35.6,
+    "fill": "rgba(70,84,108,.62)"
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.0444
+   },
+   "safe": false
+  },
+  "Level Text": {
+   "make": {
+    "kind": "text",
+    "text": "Lv 1",
+    "size": 33.8,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#e9b866",
+   "parent": "Level Pill",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Shots Pill": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     227.6,
+     71.1
+    ],
+    "radius": 35.6,
+    "fill": "rgba(70,84,108,.62)"
+   },
+   "place": {
+    "ax": 0.8123,
+    "ay": 0.0444
+   },
+   "safe": false
+  },
+  "Shots Text": {
+   "make": {
+    "kind": "text",
+    "text": "Shots 0",
+    "size": 33.8,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#e8ecf2",
+   "parent": "Shots Pill",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Fuse Label": {
+   "make": {
+    "kind": "text",
+    "text": "FUSE",
+    "size": 24.9,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#bcc6d6",
+   "place": {
+    "ax": 0.0395,
+    "ay": 0.6764,
+    "pivot": [
+     0,
+     0.5
+    ]
+   },
+   "safe": false
+  },
+  "Max Label": {
+   "make": {
+    "kind": "text",
+    "text": "max 10",
+    "size": 24.9,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#bcc6d6",
+   "place": {
+    "ax": 0.9605,
+    "ay": 0.6764,
+    "pivot": [
+     1,
+     0.5
+    ]
+   },
+   "safe": false
+  },
+  "Loadout Label": {
+   "make": {
+    "kind": "text",
+    "text": "LOADOUT",
+    "size": 24.9,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#bcc6d6",
+   "place": {
+    "ax": 0.0395,
+    "ay": 0.7625,
+    "pivot": [
+     0,
+     0.5
+    ]
+   },
+   "safe": false
+  },
+  "Tap Label": {
+   "make": {
+    "kind": "text",
+    "text": "tap to load",
+    "size": 23.1,
+    "font": "Fredoka",
+    "bold": false,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#bcc6d6",
+   "place": {
+    "ax": 0.9605,
+    "ay": 0.7625,
+    "pivot": [
+     1,
+     0.5
+    ]
+   },
+   "safe": false
+  },
+  "Aim Hint": {
+   "make": {
+    "kind": "panel",
+    "fill": "rgba(66,80,104,.84)",
+    "radius": 28.4,
+    "box": [
+     355.6,
+     56.9
+    ],
+    "layout": {
+     "dir": "horizontal",
+     "pad": [
+      24.9,
+      24.9,
+      0,
+      0
+     ],
+     "align": [
+      0.5,
+      0.5
+     ]
+    },
+    "fit": {
+     "w": true
+    }
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.6194
+   },
+   "safe": false,
+   "anim": {
+    "in": {
+     "kind": "fade",
+     "time": 0.15
+    }
+   },
+   "active": false
+  },
+  "Aim Hint Text": {
+   "make": {
+    "kind": "text",
+    "text": "Drag on the castle to aim, release",
+    "size": 30.2,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#f1dcae",
+   "parent": "Aim Hint"
+  },
+  "Toast": {
+   "make": {
+    "kind": "panel",
+    "fill": "rgba(66,80,104,.86)",
+    "radius": 33.8,
+    "box": [
+     355.6,
+     67.6
+    ],
+    "layout": {
+     "dir": "horizontal",
+     "pad": [
+      32.0,
+      32.0,
+      0,
+      0
+     ],
+     "align": [
+      0.5,
+      0.5
+     ]
+    },
+    "fit": {
+     "w": true
+    }
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5597
+   },
+   "safe": false,
+   "anim": {
+    "in": {
+     "kind": "fade",
+     "time": 0.15
+    }
+   },
+   "active": false
+  },
+  "Toast Text": {
+   "make": {
+    "kind": "text",
+    "text": "Level 1: First Shot",
+    "size": 33.8,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#e8ecf2",
+   "parent": "Toast"
+  },
+  "Tutorial Card": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     666.7,
+     74.7
+    ],
+    "radius": 30.2,
+    "fill": "#e9b866"
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.1139
+   },
+   "safe": false,
+   "active": false,
+   "anim": {
+    "in": {
+     "kind": "fade",
+     "time": 0.33
+    }
+   }
+  },
+  "Tutorial Fill": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     659.6,
+     67.6
+    ],
+    "radius": 26.7,
+    "fill": "rgba(68,82,106,.97)"
+   },
+   "parent": "Tutorial Card",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Tutorial Text": {
+   "make": {
+    "kind": "text",
+    "text": "Drag on the castle to aim. Release to fire.",
+    "size": 30.2,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)",
+    "box": [
+     595.6,
+     71.1
+    ],
+    "align": "center"
+   },
+   "color": "#f1dcae",
+   "parent": "Tutorial Card",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Tutorial Card Tall": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     666.7,
+     113.8
+    ],
+    "radius": 30.2,
+    "fill": "#e9b866"
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.1292
+   },
+   "safe": false,
+   "active": false,
+   "anim": {
+    "in": {
+     "kind": "fade",
+     "time": 0.33
+    }
+   }
+  },
+  "Tutorial Fill Tall": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     659.6,
+     106.7
+    ],
+    "radius": 26.7,
+    "fill": "rgba(68,82,106,.97)"
+   },
+   "parent": "Tutorial Card Tall",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "Tutorial Text Tall": {
+   "make": {
+    "kind": "text",
+    "text": "Crates that fall together CHAIN: ×2, then ×3 Fuse. Topple the tall tower.",
+    "size": 30.2,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)",
+    "box": [
+     595.6,
+     110.2
+    ],
+    "align": "center"
+   },
+   "color": "#f1dcae",
+   "parent": "Tutorial Card Tall",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5
+   }
+  },
+  "End Screen": {
+   "make": {
+    "kind": "panel",
+    "box": [
+     720,
+     1280
+    ],
+    "radius": 0,
+    "fill": "rgba(46,58,80,.62)"
+   },
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5,
+    "stretch": "xy",
+    "l": 0,
+    "r": 0,
+    "t": 0,
+    "b": 0
+   },
+   "safe": false,
+   "active": false,
+   "anim": {
+    "in": {
+     "kind": "fade",
+     "time": 0.5
+    }
+   }
+  },
+  "Win Title": {
+   "make": {
+    "kind": "text",
+    "text": "Castle smashed!",
+    "size": 78.2,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#ffd23f",
+   "parent": "End Screen",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.375
+   }
+  },
+  "Lose Title": {
+   "make": {
+    "kind": "text",
+    "text": "Out of Fuse",
+    "size": 78.2,
+    "font": "Fredoka",
+    "bold": true,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#fca5a5",
+   "parent": "End Screen",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.375
+   },
+   "active": false
+  },
+  "End Info": {
+   "make": {
+    "kind": "text",
+    "text": "3 Fuse left · ★★★",
+    "size": 37.3,
+    "font": "Fredoka",
+    "bold": false,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#ffffff",
+   "parent": "End Screen",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.4333
+   }
+  },
+  "End Chain": {
+   "make": {
+    "kind": "text",
+    "text": "Best chain: 6",
+    "size": 37.3,
+    "font": "Fredoka",
+    "bold": false,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#ffffff",
+   "parent": "End Screen",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.475
+   }
+  },
+  "End Tap": {
+   "make": {
+    "kind": "text",
+    "text": "Tap for the next level",
+    "size": 37.3,
+    "font": "Fredoka",
+    "bold": false,
+    "outlineWidth": 0,
+    "shadow": "rgba(0,0,0,0)"
+   },
+   "color": "#ffffff",
+   "parent": "End Screen",
+   "place": {
+    "ax": 0.5,
+    "ay": 0.5333
+   }
+  }
+ }
+}
