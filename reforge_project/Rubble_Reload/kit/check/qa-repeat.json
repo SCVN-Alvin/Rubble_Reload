@@ -1,0 +1,149 @@
+{
+ "source": "Supercent's QA history: Notion \"Playable Status\", 58 released or in-review Unity/Luna playables, 8,366 QA items read 2026-10-19 (References/guidelines/qa-history-2026-10-19/, all.tsv); 21 % of items repeat an earlier item of the same playable. Counts as cited in the guidelines' version notes (PLAYABLE v0.4, VISUAL v0.6, D-061); vfx and opening-tutorial counted from all.tsv's categories. Read by the qa-repeat-checklist Skill and shown by the Studio's review card as \"Common QA issues at Supercent\" (titles only). The four arcade-idle items (stack-response, sell-flow, machine-animation, pad-payment; V1b task 4, 2026-11-06) come from Ryan's Benchmark Gallery (packages/game-packs/benchmarks/): what QA asks other playables to copy from its gold and title standards; each names its benchmark, quoted only from a pack's study.",
+ "items": [
+  {
+   "id": "feel-values",
+   "title": "Game feel: moving, stacking or selling too slow, too fast or slippery",
+   "count": 574,
+   "playables": 56,
+   "check": "PLAN.md lists the feel values (move speed, stack and unstack rate, sell rate, money flight, pickup range, camera move times) with the source of each number; every value changed this milestone is a number with a before/after clip at the same state (capture/av-clip.mjs, same --setup). A feel change made by eye, or a value with no source, fails.",
+   "guideline": "PLAYABLE §3 Game feel (G-12)"
+  },
+  {
+   "id": "fix-landed",
+   "title": "A fix reported as done that did not show up in the build",
+   "count": 245,
+   "playables": null,
+   "check": "Every note from the last round has a still or clip at the reported state, before and after, in the orientation it was reported in (capture/freeze.mjs --setup at the same state; py.mjs imgdiff.py for stills), taken from the build after the fix. A note answered without its pair fails.",
+   "guideline": "PLAYABLE §2C (G-13)"
+  },
+  {
+   "id": "camera-moves",
+   "title": "Camera move on an unlock arrives late, holds too long or chains into another",
+   "count": 180,
+   "playables": 46,
+   "check": "Each camera move made for an event is in a clip with its times written down: it arrives before the thing appears, holds only for the event, returns to the player, never chains, never runs in the first 5 s, and the controls are locked no longer than the event.",
+   "guideline": "PLAYABLE §3 Camera moves for events (G-14)"
+  },
+  {
+   "id": "guide-arrows",
+   "title": "Guide arrow confusing: two at once, wrong target, or left behind after the step",
+   "count": 417,
+   "playables": 46,
+   "check": "At every step of a guided run: one target only; the screen-edge arrow only while the target is off screen; the arrow gone the moment its step completes; drawn above the world, under the HUD, never covering the player, the target or a label. Checked in stills of each step in both orientations and in the out-of-order run.",
+   "guideline": "PLAYABLE §3 Guidance pointers (G-15)"
+  },
+  {
+   "id": "opening",
+   "title": "Slow opening: the first move, reward or sale comes too late",
+   "count": 265,
+   "playables": 55,
+   "check": "From a real-input run and the bot: time to first input, first reward, first sale (or equivalent) and the longest stretch with no visible change, reported in seconds; the idle hint returns after a few seconds with a sound. A first sale past about 60 s or a 10 s gap is raised with the director.",
+   "guideline": "PLAYABLE §3 Pacing (G-16)"
+  },
+  {
+   "id": "contrast",
+   "title": "Items hard to see against the ground; colours or outlines uneven",
+   "count": 708,
+   "playables": 57,
+   "check": "At the game camera on a phone-sized still: every pickup, product and reward stands out from the ground under it; one colour family per role (money, danger, the button); outlines one thickness per class with no gaps; every character and carried stack has a contact shadow, all shadows in one direction.",
+   "guideline": "VISUAL §4 (G-19)"
+  },
+  {
+   "id": "scale",
+   "title": "Objects the wrong size next to the player",
+   "count": 487,
+   "playables": 56,
+   "check": "Props, machines, vehicles, carried items, stacks, labels and the walkable area are written in PLAN.md as ratios to the player's height or vehicle length and measured in the first-frame still; humans from different sources at one height; stacks have a visible cap.",
+   "guideline": "VISUAL §5 (G-20)"
+  },
+  {
+   "id": "effects",
+   "title": "Effects too small, too big or hidden from the camera",
+   "count": 829,
+   "playables": 57,
+   "check": "Each effect in scope sized as a ratio of what it belongs to, seen in a clip at the game camera on a phone-sized frame: it reads at a glance, starts where the camera can see it (not behind the object or the player) and moves with its owner.",
+   "guideline": "VISUAL §7 (G-1, G-25)"
+  },
+  {
+   "id": "sound",
+   "title": "Sound missing, late, too loud or the same for different events",
+   "count": 416,
+   "playables": 57,
+   "check": "capture/av-clip.mjs + check/audio.mjs on a run through the milestone: no dropped or late sound, no clipping, one distinct sound per event in the feedback table, repeats ramp in pitch, win and fail told apart, the end card stops game sounds. Whether a sound fits stays the director's: Not Verified otherwise.",
+   "guideline": "VISUAL §7 (G-21)"
+  },
+  {
+   "id": "end-card",
+   "title": "End card: blurry, not clickable, game still running or HUD still showing",
+   "count": 449,
+   "playables": 57,
+   "check": "When the end card is in scope: HUD, hints, tutorial and sound toggle hidden; game and its sounds stopped, the win or fail sound played; icon, logo and button sharp at the phone's pixel density; the button animated and every clickable element clicks; it appears right after the last action; landscape laid out too; nothing cut off.",
+   "guideline": "VISUAL §8 The end card (G-22)"
+  },
+  {
+   "id": "covered-clipped",
+   "title": "Something covered or cut off in landscape or on small phones",
+   "count": 329,
+   "playables": 57,
+   "check": "Every still set in portrait and landscape with the full HUD and arrows on, at phone resolution: nothing covers the player, the target, labels or customers; no effect cut by geometry, no label cut by the frame or a notch, no background short of the edge; no soft UI or text.",
+   "guideline": "VISUAL §9B (G-23)"
+  },
+  {
+   "id": "phone-only",
+   "title": "Looks right on a computer but effects are lost or soft on the phone",
+   "count": 77,
+   "playables": 37,
+   "check": "Particles, transparency, outlines and loading in scope checked on the target phone (a mid-range device; capture/ios.mjs for an iPhone) before calling the milestone visually complete; without the phone, mark the category Not Verified and say so in the readiness line.",
+   "guideline": "PLAYABLE §4 (G-18)"
+  },
+  {
+   "id": "variants",
+   "title": "Variants and tunable values asked for late",
+   "count": 235,
+   "playables": 47,
+   "check": "The tunables (speeds, prices, caps, camera sizes, intro on/off, long/short, button and HUD toggles) live in assets/config.json from the first build and are listed in PLAN.md with the variant set and what each variant tests; a variant asked for in review is answered as a config change where the design allows.",
+   "guideline": "PLAYABLE §2A (G-17)"
+  },
+  {
+   "id": "stack-response",
+   "title": "Stack behind the player: slow to follow, stiff, or flat",
+   "count": 102,
+   "countOf": "QA items that named a benchmark for this, as Ryan's Benchmark Gallery counts them (2026-11-03): the citations of the benchmarks whose \"what to copy\" names it",
+   "appliesTo": "a loop with stacks, a counter, machines or pads (the arcade idle family: Pizza Ready, Burger Please, Cafe Life, Suzy's Restaurant, Prison Life, Office Life…)",
+   "benchmark": "Pizza Ready 021 (gold, pizza-ready/studies/p021/: the stack bends as the hero moves, FlexibleItemStacker; tray pickup 0.05 s a pizza) · Pizza Ready 026 (gold, p026long: stacks tilt as the hero turns, _maxTiltAmount 10, unit not studied) · Township (gold, outside game, not studied: stacking 2×2) · QA: \"Please increase the response speed of the stack behind the player. (Ref Pizza 021)\"",
+   "check": "A clip of the player walking and turning with a full stack (items and money): the stack follows at once, bends or tilts as the benchmark's does, and grows and shrinks one item at a time at the benchmark's rate; the pickup interval and the bend or tilt amount are numbers in PLAN.md beside QA's standard. The value to meet is the one PLAN.md → Reading settled for it: the reference's or the \"QA's standard\" (from the study's ### Feel standards and references/study/benchmarks.md), as the director chose; where Reading names no benchmark, the item's own. A rigid column, a stack that lags behind the turn or one that pops in at once fails; a value with no number behind it is not-verified.",
+   "guideline": "PLAYABLE §3 Game feel (G-12)"
+  },
+  {
+   "id": "sell-flow",
+   "title": "Selling too fast or slow, or the player waits at a full counter",
+   "count": 73,
+   "countOf": "QA items that named a benchmark for this, as Ryan's Benchmark Gallery counts them (2026-11-03): the citations of the benchmarks whose \"what to copy\" names it",
+   "appliesTo": "a loop with stacks, a counter, machines or pads (the arcade idle family: Pizza Ready, Burger Please, Cafe Life, Suzy's Restaurant, Prison Life, Office Life…)",
+   "benchmark": "Pizza Ready 021 (gold, p021: hands over at 0.06 s a pizza, customers leave 0.25 s after being served; its auto-sell is not studied) · Pizza Ready 026 (gold, p026long: QA \"Adjust the selling speed to match Playable 026\"; its hand-over interval is not studied) · QA: \"Please add an auto-selling mechanic similar to Pizza 021\"",
+   "check": "A clip of a sale with items waiting on the counter and a queue: the hand-over interval and the customer's leave delay are numbers in PLAN.md beside QA's standard, and selling goes on by itself while stock and customers are there wherever the benchmark auto-sells (the player does not have to stand at the counter to keep it selling). The value to meet is the one PLAN.md → Reading settled for it: the reference's or the \"QA's standard\" (from the study's ### Feel standards and references/study/benchmarks.md), as the director chose; where Reading names no benchmark, the item's own. A sell rate set by eye, or a counter that stops selling while full, fails.",
+   "guideline": "PLAYABLE §3 Game feel (G-12)"
+  },
+  {
+   "id": "machine-animation",
+   "title": "Machine or oven animation stiff, or out of time with its output",
+   "count": 83,
+   "countOf": "QA items that named a benchmark for this, as Ryan's Benchmark Gallery counts them (2026-11-03): the citations of the benchmarks whose \"what to copy\" names it",
+   "appliesTo": "a loop with stacks, a counter, machines or pads (the arcade idle family: Pizza Ready, Burger Please, Cafe Life, Suzy's Restaurant, Prison Life, Office Life…)",
+   "benchmark": "Pizza Ready 026 (gold, p026long: one pizza every 0.25 s, the Making loop 1.58 s at animator speed 2, Start 0.53 s, End 0.48 s) · Township (gold, outside game, not studied: the machine's motion in time with each output) · Cafe Life 002 (cafe-life/studies/p002morestack/: the suction effect QA copies) · QA: \"adjust the burger machine animation so it is properly synchronized with the moment the burger is dispensed\"",
+   "check": "A clip of each machine running: its working animation plays while it makes, each item comes out on the animation's beat (the output interval and the loop length are numbers in PLAN.md, the loop a whole multiple or fraction of the interval), and items flying in and out move on arcs, not straight jumps. The value to meet is the one PLAN.md → Reading settled for it: the reference's or the \"QA's standard\" (from the study's ### Feel standards and references/study/benchmarks.md), as the director chose; where Reading names no benchmark, the item's own. A machine that makes items while idle, or items that appear off the beat, fails.",
+   "guideline": "PLAYABLE §3 Game feel (G-12); VISUAL §6 Motion"
+  },
+  {
+   "id": "pad-payment",
+   "title": "Money into a pad too slow, with one flat sound, or lost on leaving",
+   "count": 53,
+   "countOf": "QA items that named a benchmark for this, as Ryan's Benchmark Gallery counts them (2026-11-03): the citations of the benchmarks whose \"what to copy\" names it",
+   "appliesTo": "a loop with stacks, a counter, machines or pads (the arcade idle family: Pizza Ready, Burger Please, Cafe Life, Suzy's Restaurant, Prison Life, Office Life…)",
+   "benchmark": "Pizza Ready 026 (gold, p026long: 1 brick per tick while standing, interval clamp(10 / price, 0.1, 0.13) × 0.8^(n−1), a MoneySpend tick every 0.05 s with pitch 1.0 + 0.05 per tick up to 2.0, the paid part kept on leaving) · Suzy's Restaurant 011 (suzys-restaurant/studies/p011/: the same rule; QA \"increase the money insertion speed\") · Cafe Life 003 (title, not studied: node speed, the player leaving a node)",
+   "check": "A clip of paying a cheap pad and a dear one: money flies in as separate pieces at an interval that speeds up, a tick sound plays per piece with its pitch rising, a dear pad fills in about the same time as a cheap one, and walking off keeps the paid part; the interval rule and the fill time per price are numbers in PLAN.md beside QA's standard. The value to meet is the one PLAN.md → Reading settled for it: the reference's or the \"QA's standard\" (from the study's ### Feel standards and references/study/benchmarks.md), as the director chose; where Reading names no benchmark, the item's own. A pad that takes the money in one jump with one sound, or loses it on leaving, fails.",
+   "guideline": "PLAYABLE §3 Game feel (G-12); VISUAL §7 (G-21)"
+  }
+ ]
+}

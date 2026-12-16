@@ -1,0 +1,25 @@
+{
+  "name": "rubble_reload",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A playable made from the kit's starter (packages/playable-kit/new-project.mjs); the kit's copy is in kit/",
+  "scripts": {
+    "dev": "node kit/build/gen-manifest.mjs && vite",
+    "build": "node kit/build/gen-manifest.mjs && tsc --noEmit && vite build && node kit/build/pack.mjs dist && node kit/check/scale.mjs --warn",
+    "preview": "vite preview",
+    "budget": "node kit/check/budget.mjs",
+    "manifest": "node kit/build/gen-manifest.mjs",
+    "scale-check": "node kit/check/scale.mjs",
+    "postinstall": "yarn --cwd kit install --frozen-lockfile"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.27.1",
+    "@babylonjs/loaders": "9.27.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "~5.9.3",
+    "vite": "7.3.5"
+  }
+}

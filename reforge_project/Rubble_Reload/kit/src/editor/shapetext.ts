@@ -1,0 +1,9 @@
+// Dev only (src/editor): the blockout shapes' words for the editor's inspector, kept out of scene/shapes.ts so a packed
+// game carries none of them (Codex's audit of SK: the labels and hints shipped with the shape table; D-040).
+export const SHAPE_TEXT: Record<string, { label: string; about: string; params: Record<string, { label: string; hint: string }> }> = {
+  Box: { label: "Box", about: "a box standing on its pivot; its faces tile a texture by the metre", params: { w: { label: "Width", hint: "along x" }, h: { label: "Height", hint: "up" }, d: { label: "Depth", hint: "along z" } } },
+  Ramp: { label: "Ramp", about: "a wedge rising from its front (−z) to its back (+z): a slope, a roof, a ramp", params: { w: { label: "Width", hint: "along x" }, h: { label: "Height", hint: "at the back" }, d: { label: "Depth", hint: "along z, the run" } } },
+  Stairs: { label: "Stairs", about: "solid steps rising toward +z; each step as deep as the depth over the steps", params: { w: { label: "Width", hint: "along x" }, h: { label: "Height", hint: "of the top step" }, d: { label: "Depth", hint: "along z" }, n: { label: "Steps", hint: "how many steps" } } },
+  Column: { label: "Column", about: "a cylinder standing on its pivot; a top radius of its own makes a cone (0) or a cup (wider)", params: { h: { label: "Height", hint: "up" }, r: { label: "Radius", hint: "at the bottom" }, t: { label: "Top radius", hint: "0: a cone; wider than the bottom: a cup" }, n: { label: "Sides", hint: "around (6 reads as a hexagon)" } } },
+  Pipe: { label: "Pipe", about: "a ring with a hole standing on its pivot: a pot, a well, a tyre", params: { h: { label: "Height", hint: "up" }, r: { label: "Radius", hint: "outside" }, k: { label: "Thickness", hint: "of the wall" }, n: { label: "Sides", hint: "around" } } },
+};

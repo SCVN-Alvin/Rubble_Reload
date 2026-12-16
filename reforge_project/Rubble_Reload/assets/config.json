@@ -1,0 +1,9 @@
+{
+ "moveSpeed": 6,
+ "portraitDistance": 5.4,
+ "landscapeDistance": 3.9,
+ "cameraDistance": 20,
+ "maxFps": 60,
+ "maxPixelRatio": 2,
+ "timeScale": 1
+}

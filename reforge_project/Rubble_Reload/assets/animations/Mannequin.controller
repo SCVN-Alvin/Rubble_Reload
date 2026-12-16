@@ -1,0 +1,95 @@
+{
+ "states": [
+  "Player_Pickax_Idle",
+  "Player_Run",
+  "Jump"
+ ],
+ "default": "Player_Pickax_Idle",
+ "parameters": [
+  {
+   "name": "speed",
+   "type": "float",
+   "value": 0
+  },
+  {
+   "name": "grounded",
+   "type": "bool",
+   "value": true
+  },
+  {
+   "name": "jump",
+   "type": "trigger"
+  }
+ ],
+ "transitions": [
+  {
+   "from": "Player_Pickax_Idle",
+   "to": "Player_Run",
+   "conditions": [
+    {
+     "param": "speed",
+     "mode": "greater",
+     "threshold": 0.1
+    }
+   ],
+   "duration": 0.15,
+   "interrupt": true
+  },
+  {
+   "from": "Player_Run",
+   "to": "Player_Pickax_Idle",
+   "conditions": [
+    {
+     "param": "speed",
+     "mode": "less",
+     "threshold": 0.1
+    }
+   ],
+   "duration": 0.2,
+   "interrupt": true
+  },
+  {
+   "from": "*",
+   "to": "Jump",
+   "conditions": [
+    {
+     "param": "jump",
+     "mode": "if"
+    }
+   ],
+   "duration": 0.08
+  },
+  {
+   "from": "Jump",
+   "to": "Player_Run",
+   "conditions": [
+    {
+     "param": "grounded",
+     "mode": "if"
+    },
+    {
+     "param": "speed",
+     "mode": "greater",
+     "threshold": 0.1
+    }
+   ],
+   "duration": 0.15
+  },
+  {
+   "from": "Jump",
+   "to": "Player_Pickax_Idle",
+   "conditions": [
+    {
+     "param": "grounded",
+     "mode": "if"
+    },
+    {
+     "param": "speed",
+     "mode": "less",
+     "threshold": 0.1
+    }
+   ],
+   "duration": 0.2
+  }
+ ]
+}

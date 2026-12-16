@@ -1,0 +1,85 @@
+{
+ "moveSpeed": {
+  "label": "Move speed",
+  "hint": "how fast the mannequin runs",
+  "group": "Gameplay",
+  "min": 1,
+  "max": 20,
+  "step": 0.5,
+  "unit": "m/s",
+  "low": "slow",
+  "high": "fast",
+  "ref": "_Player_MoveSpeed",
+  "factor": 1
+ },
+ "timeScale": {
+  "label": "Game speed",
+  "hint": "the whole game slower or faster (1 = normal)",
+  "group": "Gameplay",
+  "min": 0.25,
+  "max": 2,
+  "step": 0.05,
+  "unit": "×",
+  "low": "slow motion",
+  "high": "fast forward"
+ },
+ "portraitDistance": {
+  "label": "Camera size · portrait",
+  "hint": "how much of the map the phone shows upright (half the view's height)",
+  "group": "Camera",
+  "min": 4,
+  "max": 30,
+  "step": 0.5,
+  "unit": "m",
+  "low": "close",
+  "high": "wide",
+  "ref": "_Camera_PortraitDistance",
+  "factor": 1
+ },
+ "landscapeDistance": {
+  "label": "Camera size · landscape",
+  "hint": "how much of the map the phone shows sideways (half the view's height)",
+  "group": "Camera",
+  "min": 4,
+  "max": 30,
+  "step": 0.5,
+  "unit": "m",
+  "low": "close",
+  "high": "wide",
+  "ref": "_Camera_LandscapeDistance",
+  "factor": 1
+ },
+ "cameraDistance": {
+  "label": "Follow distance",
+  "hint": "how far back the camera sits behind the player (the top-down view looks the same; tall scenery close to the camera may be cut)",
+  "group": "Camera",
+  "min": 5,
+  "max": 50,
+  "step": 1,
+  "unit": "m",
+  "low": "near",
+  "high": "far"
+ },
+ "maxFps": {
+  "label": "Max FPS",
+  "hint": "frame cap",
+  "group": "Technical",
+  "min": 30,
+  "max": 60,
+  "step": 30,
+  "unit": "fps",
+  "tune": false,
+  "restart": true
+ },
+ "maxPixelRatio": {
+  "label": "Max pixel ratio",
+  "hint": "the most device pixels per CSS pixel (sharper costs more)",
+  "group": "Technical",
+  "min": 1,
+  "max": 3,
+  "step": 0.25,
+  "unit": "×",
+  "tune": false,
+  "restart": true
+ }
+}

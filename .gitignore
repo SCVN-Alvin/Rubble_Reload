@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+
+# Dependencies
+node_modules/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+.pnp.*
+
+# Build output
+# Do not add a bare "build/" or "env/" rule: kit/build/ and assets/env/ are source.
+dist/
+*.tsbuildinfo
+.vite/
+
+# Local tool state
+.studio/
+.claude/settings.local.json
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Logs, caches and temporary files
+*.log
+.cache/
+coverage/
+*.tmp
+
+# Python (kit scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp

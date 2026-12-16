@@ -1,0 +1,187 @@
+{
+ "M_Floor": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.56,
+   0.56,
+   0.57
+  ],
+  "shadowColor": [
+   0.6,
+   0.6,
+   0.62
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000,
+  "grid": {
+   "size": 1,
+   "width": 0.025,
+   "shade": 0.86,
+   "major": 5
+  }
+ },
+ "M_Wall": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.34,
+   0.345,
+   0.36
+  ],
+  "shadowColor": [
+   0.6,
+   0.6,
+   0.62
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000
+ },
+ "M_Block": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.62,
+   0.62,
+   0.63
+  ],
+  "shadowColor": [
+   0.62,
+   0.62,
+   0.64
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000
+ },
+ "M_Pad": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.6,
+   0.2,
+   0.18
+  ],
+  "shadowColor": [
+   0.62,
+   0.6,
+   0.6
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000
+ },
+ "M_Ball": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.93,
+   0.5,
+   0.18
+  ],
+  "shadowColor": [
+   0.6,
+   0.5,
+   0.48
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000
+ },
+ "M_Ball_Band": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.96,
+   0.95,
+   0.92
+  ],
+  "shadowColor": [
+   0.6,
+   0.6,
+   0.62
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000
+ },
+ "M_Mannequin": {
+  "shader": "Toony Colors Pro 2/Hybrid Shader 2",
+  "kind": "toon",
+  "color": [
+   0.66,
+   0.66,
+   0.67
+  ],
+  "shadowColor": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "highlightColor": [
+   1,
+   1,
+   1
+  ],
+  "ramp": {
+   "threshold": 0.6,
+   "smoothing": 0.35
+  },
+  "queue": 2000,
+  "specular": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "size": 0.2,
+   "smoothness": 0.3,
+   "roughness": 0.5,
+   "stylized": false
+  }
+ }
+}

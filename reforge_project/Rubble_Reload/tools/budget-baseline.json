@@ -1,0 +1,9 @@
+{
+ "note": "draws per frame (main + shadow) at the budget views; budget.mjs --update",
+ "views": {
+  "start": {
+   "main": 5,
+   "shadow": 5
+  }
+ }
+}
